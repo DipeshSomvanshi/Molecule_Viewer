@@ -1,0 +1,10 @@
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER\MVIEW\_DEPS\CORRADE-SUBBUILD\CMAKEFILES\1142A3B8FA01F5D2978C6C38C960DBE6\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Dipesh-Work/Documents/Molecular_viewer/mview/_deps/corrade-subbuild -BC:/Users/Dipesh-Work/Documents/Molecular_viewer/mview/_deps/corrade-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Dipesh-Work/Documents/Molecular_viewer/mview/_deps/corrade-subbuild/corrade-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

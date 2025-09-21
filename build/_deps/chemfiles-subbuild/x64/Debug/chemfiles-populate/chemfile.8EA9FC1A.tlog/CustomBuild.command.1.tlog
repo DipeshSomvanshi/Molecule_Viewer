@@ -1,0 +1,150 @@
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\B1681F9C6C10B21C577E284B8A63FF67\CHEMFILES-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/tmp/chemfiles-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/src/chemfiles-populate-stamp/Debug/chemfiles-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\B1681F9C6C10B21C577E284B8A63FF67\CHEMFILES-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/tmp/chemfiles-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/src/chemfiles-populate-stamp/Debug/chemfiles-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\B1681F9C6C10B21C577E284B8A63FF67\CHEMFILES-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\chemfiles-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/tmp/chemfiles-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\B1681F9C6C10B21C577E284B8A63FF67\CHEMFILES-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/src/chemfiles-populate-stamp/Debug/chemfiles-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\B1681F9C6C10B21C577E284B8A63FF67\CHEMFILES-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\chemfiles-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/src/chemfiles-populate-stamp/Debug/chemfiles-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\B1681F9C6C10B21C577E284B8A63FF67\CHEMFILES-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\chemfiles-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/src/chemfiles-populate-stamp/Debug/chemfiles-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\B1681F9C6C10B21C577E284B8A63FF67\CHEMFILES-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\chemfiles-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/src/chemfiles-populate-stamp/Debug/chemfiles-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\B1681F9C6C10B21C577E284B8A63FF67\CHEMFILES-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\chemfiles-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/src/chemfiles-populate-stamp/Debug/chemfiles-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\A4257692AF24120156884BCD6ED92699\CHEMFILES-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/Debug/chemfiles-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/chemfiles-populate-prefix/src/chemfiles-populate-stamp/Debug/chemfiles-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKEFILES\3B2F294955F5205CF6B11CB151DBA0F9\CHEMFILES-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\CHEMFILES-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild -BC:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild --check-stamp-file C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\654246fafeca4d3b4fcd4a36f5275b8a\corrade-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\654246fafeca4d3b4fcd4a36f5275b8a\corrade-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\654246fafeca4d3b4fcd4a36f5275b8a\corrade-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\654246fafeca4d3b4fcd4a36f5275b8a\corrade-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\654246fafeca4d3b4fcd4a36f5275b8a\corrade-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\654246fafeca4d3b4fcd4a36f5275b8a\corrade-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\654246fafeca4d3b4fcd4a36f5275b8a\corrade-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\654246fafeca4d3b4fcd4a36f5275b8a\corrade-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\7753313705a93f4288496106436023d1\corrade-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\1142a3b8fa01f5d2978c6c38c960dbe6\corrade-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer\mview\_deps\corrade-subbuild\CMakeFiles\corrade-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{AA119AD7-5604-3387-BE26-DD24F24836A4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

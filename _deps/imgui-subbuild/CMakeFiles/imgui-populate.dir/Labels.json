@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7603240c0adbfe617dfb79fd13ab37f6/imgui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/873f1461a33f8c871568739b874410e2/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7d24072525ae9125d44366a0d743aa79/imgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7d24072525ae9125d44366a0d743aa79/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7d24072525ae9125d44366a0d743aa79/imgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7d24072525ae9125d44366a0d743aa79/imgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7d24072525ae9125d44366a0d743aa79/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7d24072525ae9125d44366a0d743aa79/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7d24072525ae9125d44366a0d743aa79/imgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/imgui-subbuild/CMakeFiles/7d24072525ae9125d44366a0d743aa79/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

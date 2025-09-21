@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\_deps\glfw-subbuild\CMakeFiles\f7478b353823c3f17911cd89e3b99a8f\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{40D2A5F1-0307-3FB2-BEFF-6BFAB84906D0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

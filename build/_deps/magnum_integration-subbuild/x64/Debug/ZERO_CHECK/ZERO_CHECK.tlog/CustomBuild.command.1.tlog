@@ -1,0 +1,10 @@
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM_INTEGRATION-SUBBUILD\CMAKEFILES\79512B90BDA13ED30D2A5466C9BFFF90\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild -BC:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/magnum_integration-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

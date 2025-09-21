@@ -1,0 +1,47 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CMakePredefinedTargets", "CMakePredefinedTargets", "{DA738AB5-F64D-3189-8685-FB54C15FBEE1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ExternalProjectTargets", "ExternalProjectTargets", "{42927AE5-CA6A-3BBA-8A51-31C8DABE88F0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "magnum_integration-populate", "ExternalProjectTargets\magnum_integration-populate", "{68F8C796-6E67-3901-801B-66020DE0DE22}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{65344944-487E-366E-B873-381B79D26025}"
+	ProjectSection(ProjectDependencies) = postProject
+		{B8DAB660-2A2D-37F1-B39C-3DE74101727A} = {B8DAB660-2A2D-37F1-B39C-3DE74101727A}
+		{8A375110-CA4F-3276-AA8E-08A67DD3BA13} = {8A375110-CA4F-3276-AA8E-08A67DD3BA13}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{B8DAB660-2A2D-37F1-B39C-3DE74101727A}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "magnum_integration-populate", "magnum_integration-populate.vcxproj", "{8A375110-CA4F-3276-AA8E-08A67DD3BA13}"
+	ProjectSection(ProjectDependencies) = postProject
+		{B8DAB660-2A2D-37F1-B39C-3DE74101727A} = {B8DAB660-2A2D-37F1-B39C-3DE74101727A}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65344944-487E-366E-B873-381B79D26025}.Debug|x64.ActiveCfg = Debug|x64
+		{B8DAB660-2A2D-37F1-B39C-3DE74101727A}.Debug|x64.ActiveCfg = Debug|x64
+		{B8DAB660-2A2D-37F1-B39C-3DE74101727A}.Debug|x64.Build.0 = Debug|x64
+		{8A375110-CA4F-3276-AA8E-08A67DD3BA13}.Debug|x64.ActiveCfg = Debug|x64
+		{8A375110-CA4F-3276-AA8E-08A67DD3BA13}.Debug|x64.Build.0 = Debug|x64
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{65344944-487E-366E-B873-381B79D26025} = {DA738AB5-F64D-3189-8685-FB54C15FBEE1}
+		{B8DAB660-2A2D-37F1-B39C-3DE74101727A} = {DA738AB5-F64D-3189-8685-FB54C15FBEE1}
+		{68F8C796-6E67-3901-801B-66020DE0DE22} = {42927AE5-CA6A-3BBA-8A51-31C8DABE88F0}
+		{8A375110-CA4F-3276-AA8E-08A67DD3BA13} = {68F8C796-6E67-3901-801B-66020DE0DE22}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B5721350-6E43-30A9-AD3A-F130686FFB7A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/chemfiles-populate"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/3b2f294955f5205cf6b11cb151dba0f9/chemfiles-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/a4257692af24120156884bcd6ed92699/chemfiles-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/b1681f9c6c10b21c577e284b8a63ff67/chemfiles-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/b1681f9c6c10b21c577e284b8a63ff67/chemfiles-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/b1681f9c6c10b21c577e284b8a63ff67/chemfiles-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/b1681f9c6c10b21c577e284b8a63ff67/chemfiles-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/b1681f9c6c10b21c577e284b8a63ff67/chemfiles-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/b1681f9c6c10b21c577e284b8a63ff67/chemfiles-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/b1681f9c6c10b21c577e284b8a63ff67/chemfiles-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/chemfiles-subbuild/CMakeFiles/b1681f9c6c10b21c577e284b8a63ff67/chemfiles-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"chemfiles-populate"
+		],
+		"name" : "chemfiles-populate"
+	}
+}

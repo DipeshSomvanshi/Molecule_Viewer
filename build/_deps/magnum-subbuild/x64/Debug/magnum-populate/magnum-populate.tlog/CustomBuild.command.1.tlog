@@ -1,0 +1,150 @@
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\59BF171B968AE024D3C439062E25E1A6\MAGNUM-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/tmp/magnum-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/src/magnum-populate-stamp/Debug/magnum-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\59BF171B968AE024D3C439062E25E1A6\MAGNUM-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/tmp/magnum-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/src/magnum-populate-stamp/Debug/magnum-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\59BF171B968AE024D3C439062E25E1A6\MAGNUM-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/tmp/magnum-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\59BF171B968AE024D3C439062E25E1A6\MAGNUM-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/src/magnum-populate-stamp/Debug/magnum-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\59BF171B968AE024D3C439062E25E1A6\MAGNUM-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/src/magnum-populate-stamp/Debug/magnum-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\59BF171B968AE024D3C439062E25E1A6\MAGNUM-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/src/magnum-populate-stamp/Debug/magnum-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\59BF171B968AE024D3C439062E25E1A6\MAGNUM-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/src/magnum-populate-stamp/Debug/magnum-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\59BF171B968AE024D3C439062E25E1A6\MAGNUM-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/src/magnum-populate-stamp/Debug/magnum-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\83DD3BCB0142C9447A61288E38196C16\MAGNUM-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/CMakeFiles/Debug/magnum-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/magnum-populate-prefix/src/magnum-populate-stamp/Debug/magnum-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKEFILES\6498DAF192A5F68AC07FADE807BAF345\MAGNUM-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild -BC:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild --check-stamp-file C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

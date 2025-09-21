@@ -1,0 +1,3 @@
+C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/magnum_integration-populate.dir
+C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/ZERO_CHECK.dir

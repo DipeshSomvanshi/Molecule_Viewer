@@ -1,0 +1,10 @@
+^C:\USERS\DIPESH-WORK\DOCUMENTS\MOLECULAR_VIEWER_MAGNUM\MVIEW\BUILD\_DEPS\MAGNUM-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild -BC:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild --check-stamp-file C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

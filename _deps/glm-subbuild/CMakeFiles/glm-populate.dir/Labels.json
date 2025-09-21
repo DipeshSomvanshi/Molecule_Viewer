@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/glm-populate"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/9bb05e3a4230bdf5fd869d10621f0fc4/glm-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/c69ff745d4281b59f98bfd9680ed4808/glm-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/7cf1874fb092fa33c0d5d8754361d716/glm-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/7cf1874fb092fa33c0d5d8754361d716/glm-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/7cf1874fb092fa33c0d5d8754361d716/glm-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/7cf1874fb092fa33c0d5d8754361d716/glm-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/7cf1874fb092fa33c0d5d8754361d716/glm-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/7cf1874fb092fa33c0d5d8754361d716/glm-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/7cf1874fb092fa33c0d5d8754361d716/glm-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/_deps/glm-subbuild/CMakeFiles/7cf1874fb092fa33c0d5d8754361d716/glm-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glm-populate"
+		],
+		"name" : "glm-populate"
+	}
+}

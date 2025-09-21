@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\4e9c7ce9b83a8564dbef13bbae5697c9\magnum_integration-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\4e9c7ce9b83a8564dbef13bbae5697c9\magnum_integration-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\4e9c7ce9b83a8564dbef13bbae5697c9\magnum_integration-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\4e9c7ce9b83a8564dbef13bbae5697c9\magnum_integration-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\4e9c7ce9b83a8564dbef13bbae5697c9\magnum_integration-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\4e9c7ce9b83a8564dbef13bbae5697c9\magnum_integration-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\4e9c7ce9b83a8564dbef13bbae5697c9\magnum_integration-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\4e9c7ce9b83a8564dbef13bbae5697c9\magnum_integration-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\70dcb981954b77be0d89ac9fa5c1bc35\magnum_integration-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\79512b90bda13ed30d2a5466c9bfff90\magnum_integration-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\magnum_integration-subbuild\CMakeFiles\magnum_integration-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E773D15E-D36E-3B58-B7A6-7DF8E1B52FB2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

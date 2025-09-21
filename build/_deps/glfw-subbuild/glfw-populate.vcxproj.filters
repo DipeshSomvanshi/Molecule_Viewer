@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\ae3debafc3d3d10ada637fc19767cc05\glfw-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\ae3debafc3d3d10ada637fc19767cc05\glfw-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\ae3debafc3d3d10ada637fc19767cc05\glfw-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\ae3debafc3d3d10ada637fc19767cc05\glfw-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\ae3debafc3d3d10ada637fc19767cc05\glfw-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\ae3debafc3d3d10ada637fc19767cc05\glfw-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\ae3debafc3d3d10ada637fc19767cc05\glfw-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\ae3debafc3d3d10ada637fc19767cc05\glfw-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\0fa5f3c86d37138b0554352bbb2cfd21\glfw-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\7eef96a6b055d2262fe4620db574ab16\glfw-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\glfw-subbuild\CMakeFiles\glfw-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{ABFA8C42-390F-39BD-AA8D-1A41B7529CFE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\3fe07c9bfda5f1e6559794518bf2bc6d\imgui-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\3fe07c9bfda5f1e6559794518bf2bc6d\imgui-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\3fe07c9bfda5f1e6559794518bf2bc6d\imgui-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\3fe07c9bfda5f1e6559794518bf2bc6d\imgui-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\3fe07c9bfda5f1e6559794518bf2bc6d\imgui-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\3fe07c9bfda5f1e6559794518bf2bc6d\imgui-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\3fe07c9bfda5f1e6559794518bf2bc6d\imgui-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\3fe07c9bfda5f1e6559794518bf2bc6d\imgui-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\d0459cc341986056704209c3bdf9f111\imgui-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\14749d8d65d49ea549eac7f99abeff2a\imgui-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Dipesh-Work\Documents\Molecular_viewer_magnum\mview\build\_deps\imgui-subbuild\CMakeFiles\imgui-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{511D26FD-FC86-30AC-A333-1CEFE16347EA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

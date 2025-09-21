@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/magnum_integration-populate"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/79512b90bda13ed30d2a5466c9bfff90/magnum_integration-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/70dcb981954b77be0d89ac9fa5c1bc35/magnum_integration-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/4e9c7ce9b83a8564dbef13bbae5697c9/magnum_integration-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/4e9c7ce9b83a8564dbef13bbae5697c9/magnum_integration-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/4e9c7ce9b83a8564dbef13bbae5697c9/magnum_integration-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/4e9c7ce9b83a8564dbef13bbae5697c9/magnum_integration-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/4e9c7ce9b83a8564dbef13bbae5697c9/magnum_integration-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/4e9c7ce9b83a8564dbef13bbae5697c9/magnum_integration-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/4e9c7ce9b83a8564dbef13bbae5697c9/magnum_integration-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/magnum_integration-subbuild/CMakeFiles/4e9c7ce9b83a8564dbef13bbae5697c9/magnum_integration-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"magnum_integration-populate"
+		],
+		"name" : "magnum_integration-populate"
+	}
+}

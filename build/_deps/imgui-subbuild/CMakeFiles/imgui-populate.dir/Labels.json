@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/14749d8d65d49ea549eac7f99abeff2a/imgui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/d0459cc341986056704209c3bdf9f111/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/3fe07c9bfda5f1e6559794518bf2bc6d/imgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/3fe07c9bfda5f1e6559794518bf2bc6d/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/3fe07c9bfda5f1e6559794518bf2bc6d/imgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/3fe07c9bfda5f1e6559794518bf2bc6d/imgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/3fe07c9bfda5f1e6559794518bf2bc6d/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/3fe07c9bfda5f1e6559794518bf2bc6d/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/3fe07c9bfda5f1e6559794518bf2bc6d/imgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Dipesh-Work/Documents/Molecular_viewer_magnum/mview/build/_deps/imgui-subbuild/CMakeFiles/3fe07c9bfda5f1e6559794518bf2bc6d/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}
